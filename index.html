@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo app</title>
+    <script src="https://kit.fontawesome.com/94967c4806.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="status-container">
+            <div class="details">
+                <h1>Todo Done</h1>
+                <h5>Keep it up!</h5>
+                <div id="progressBar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+            <div class="status-number">
+                <p id="number">0 / 0</p>
+            </div>
+        </div>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Write your task">
+            <button type="submit" id="newTask">
+                +
+            </button>
+        </form>
+
+        <ul class="taskList">
+            
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</body>
+</html>
